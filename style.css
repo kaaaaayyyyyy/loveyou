@@ -1,0 +1,554 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff8fab,#ffb3c6);
+    min-height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* ===========================
+   HALAMAN
+=========================== */
+
+.page{
+    display:none;
+    width:100%;
+    height:100vh;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.page.active{
+    display:flex;
+    animation:fade .5s ease;
+}
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.card{
+
+    width:420px;
+    max-width:100%;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+
+    text-align:center;
+
+}
+
+/* ===========================
+   JUDUL
+=========================== */
+
+h1{
+
+    color:#ff4d6d;
+
+    margin-bottom:15px;
+
+}
+
+h2{
+
+    color:#ff4d6d;
+
+    margin-bottom:20px;
+
+}
+
+h3{
+
+    color:#ff4d6d;
+
+    margin-top:15px;
+
+}
+
+/* ===========================
+   PARAGRAF
+=========================== */
+
+p{
+
+    color:#555;
+
+    line-height:1.8;
+
+    margin-bottom:15px;
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+button{
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff4d6d;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+    margin-top:15px;
+
+}
+
+button:hover{
+
+    transform:scale(1.05);
+
+    background:#ff2d55;
+
+}
+
+/* ===========================
+   MENU
+=========================== */
+
+.menu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+.menu button{
+
+    width:100%;
+
+}
+
+/* ===========================
+   SURAT
+=========================== */
+
+.letter{
+
+    max-height:350px;
+
+    overflow-y:auto;
+
+    text-align:left;
+
+    padding-right:10px;
+
+}
+
+.letter::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.letter::-webkit-scrollbar-thumb{
+
+    background:#ff4d6d;
+
+    border-radius:20px;
+
+}
+
+.letter::-webkit-scrollbar-track{
+
+    background:#ffe5ec;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:480px){
+
+.card{
+
+    width:100%;
+
+    padding:20px;
+
+}
+
+h1{
+
+    font-size:28px;
+
+}
+
+h2{
+
+    font-size:22px;
+
+}
+
+}
+
+/* ===========================
+   GALLERY FOTO
+=========================== */
+
+.slider{
+    position:relative;
+    width:100%;
+    height:380px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:20px;
+    overflow:hidden;
+
+    background:linear-gradient(135deg,#fff0f5,#ffe5ec);
+    border-radius:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.slides{
+    position:relative;
+    width:100%;
+    height:100%;
+}
+
+.slide{
+    position:absolute;
+    top:50%;
+    left:50%;
+
+    width:220px;
+    height:280px;
+
+    transform:translate(-50%,-50%) rotate(-6deg) scale(.8);
+
+    object-fit:cover;
+
+    background:#fff;
+    padding:10px;
+    border-radius:15px;
+    border:6px solid #fff;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.25);
+
+    opacity:0;
+    transition:.6s ease;
+}
+
+.slide.active{
+    opacity:1;
+    transform:translate(-50%,-50%) rotate(0deg) scale(1);
+}
+
+/* ===========================
+   TOMBOL PREV NEXT
+=========================== */
+
+.prev,
+.next{
+
+    position:absolute;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:rgba(255,255,255,.8);
+
+    color:#ff4d6d;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    z-index:20;
+
+    transition:.3s;
+}
+
+.prev{
+
+    left:10px;
+
+}
+
+.next{
+
+    right:10px;
+
+}
+
+.prev:hover,
+.next:hover{
+
+    background:#ff4d6d;
+
+    color:white;
+
+}
+
+/* ===========================
+   DOT
+=========================== */
+
+.dots{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:10px;
+
+    margin:20px 0;
+
+}
+
+.dot{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+    background:#ffc7d4;
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.dot.active{
+
+    background:#ff4d6d;
+
+    width:30px;
+
+    border-radius:20px;
+
+}
+
+/* ===========================
+   MUSIC
+=========================== */
+
+.music-cover{
+
+    width:180px;
+
+    height:180px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    margin:20px auto;
+
+    display:block;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+
+}
+
+audio{
+
+    width:100%;
+
+    margin-top:20px;
+
+}
+
+.music-text{
+
+    margin-top:20px;
+
+    font-style:italic;
+
+    color:#777;
+
+}
+
+/* ===========================
+   ENDING
+=========================== */
+
+.ending-card h1{
+
+    font-size:60px;
+
+}
+
+.ending-card h2{
+
+    margin-top:20px;
+
+}
+
+.ending-card{
+
+    animation:zoom 1s ease;
+
+}
+
+@keyframes zoom{
+
+    from{
+
+        transform:scale(.8);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+/* ===========================
+   BACKGROUND HEARTS
+=========================== */
+
+#hearts{
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:100%;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+}
+
+.heart{
+
+    position:absolute;
+
+    color:#ff4d6d;
+
+    animation:fall linear forwards;
+
+}
+
+@keyframes fall{
+
+    from{
+
+        transform:translateY(-120px);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(110vh);
+
+        opacity:0;
+
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:480px){
+
+.slider{
+
+    height:200px;
+
+}
+
+.prev,
+.next{
+
+    width:38px;
+
+    height:38px;
+
+    font-size:20px;
+
+}
+
+.music-cover{
+
+    width:150px;
+
+    height:150px;
+
+}
+
+}

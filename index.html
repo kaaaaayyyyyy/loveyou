@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 1 Month ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- Background Hati -->
+<div id="hearts"></div>
+
+<!-- ================= HOME ================= -->
+
+<section id="home" class="page active">
+
+    <div class="card">
+
+        <h1>💖 Happy 1 Month 💖</h1>
+
+        <p>
+            Selamat datang di website kecil yang aku buat khusus buat kamu 🤍
+        </p>
+
+        <button onclick="openWebsite()">
+            Buka Website 💌
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= MENU ================= -->
+
+<section id="menu" class="page">
+
+    <div class="card">
+
+        <h1>❤️ Our Story ❤️</h1>
+
+        <div class="menu">
+
+            <button onclick="showPage('letter')">
+                📖 Surat
+            </button>
+
+            <button onclick="showPage('gallery')">
+                📸 Gallery
+            </button>
+
+            <button onclick="showPage('music')">
+                🎵 Lagu
+            </button>
+
+            <button onclick="showPage('ending')">
+                💌 Penutup
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= SURAT ================= -->
+
+<section id="letter" class="page">
+
+<div class="card">
+
+<h2>💌 Surat Untuk Kamu</h2>
+
+<div class="letter">
+
+<p>
+
+Happy 1st Month Anniversary my lovee!! 🥹🤍
+
+</p>
+
+<p>
+
+happy 1 month anniversary pacarkuuu. semogaaa kitaaa bisaaa terusss sama-samaaa, 
+makinnn dewasaaa, makinnn salingg ngertiinnn, makinnn kuatt ngejalaninn semuanya, 
+dannn semogaaa kamuuu makinnn sayanggg samaaa keluargaaa dannn samaaa akuuu jugaaa hehehe. 🤍
+
+</p>
+
+<p>
+
+do you know? God loves you so much. 
+jadiii jangannn pernahhh ngerasaa kaloo kamuuu sendiriann yaaa.
+dannn ingett, sekaranggg kamuuu jugaaa punyaaa akuuu yanggg bakalll selaluu adaaa buattt kamuuu. 🤍
+
+</p>
+
+<p>
+
+I LOOOVEEE YOOOUUU SOOO MUUUCHHHH. 
+akuuu gaa pernahhh nyangkaaa bakalll kenalll oranggg sebaikkk, segantenggg, sesabarrr kamuuu. 
+makasiii yaaa udaaa mauuu jadiii bagiannn darii hiduppp akuuu. 
+makasiii udaaa bertahannn samaaa akuuu, makasiii udaaa selaluu usahaa buattt hubungan kitaaa, 
+dannn makasiii udaaa jadiii rumahhh buattt akuuu. 🫂🤍
+
+❤️
+
+</p>
+
+<p>
+
+di anniversary kitaaa yanggg pertamaa iniii, akuuu pengennn kamuuu tahu satuu hall... 
+kalauu jarakkk nggakk pernahhh bikinnn akuuu ngerasaa jauhhh dari kamuuu. 
+justruuu setiappp hariii akuuu makinnn bersyukurrr punyaaa kamuuu. 
+semogaaa hubungan kitaaa selaluuu dipenuhin samaaa bahagiaaa, salingg percayaaa, salingg jagaaa, 
+dannn semogaaa kitaaa bisaaa sama-samaaa terusss sampaiii banyakkk bulan, banyakkk tahun, bahkan selamanyaaa. 🤍
+
+</p>
+
+<p>
+
+terimakasiii yaaa sayanggg, 
+untukkk satuu bulannn yanggg penuh cintaaa, tawaaa, dannn ceritaaa. 
+semogaaa ini baru awalan darii banyakkk cerita indahhh kitaaa ke depannn. 
+akuuu bakalll selaluu doainnn yanggg terbaikkk buattt kamuuu, nemeninnn kamuuu, dannn sayanggg samaaa kamuuu. 🤍
+
+</p>
+
+<p>
+
+happy 1st month anniversary, my favorite person. 
+thank you for choosing me every single day.
+ i love you today, tomorrow, and foreverrr. 🤍🫶🏻
+
+</p>
+
+</div>
+
+<button onclick="backMenu()">
+
+⬅ Kembali
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ================= GALLERY ================= -->
+
+<section id="gallery" class="page">
+
+<div class="card">
+
+<h2>📸 Kenangan Kita</h2>
+
+<div class="slider">
+
+<button class="prev">
+
+❮
+
+</button>
+
+<div class="slides">
+
+<img src="images/foto1.jpg" class="slide active">
+
+<img src="images/foto2.jpeg" class="slide">
+
+<img src="images/foto3.jpeg" class="slide">
+
+<img src="images/foto4.jpeg" class="slide">
+
+</div>
+
+<button class="next">
+
+❯
+
+</button>
+
+</div>
+
+<div class="dots">
+
+<span class="dot active"></span>
+
+<span class="dot"></span>
+
+<span class="dot"></span>
+
+<span class="dot"></span>
+
+</div>
+
+<button onclick="backMenu()">
+
+⬅ Kembali
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ================= MUSIC ================= -->
+
+<section id="music" class="page">
+
+    <div class="card">
+
+        <h2>🎵 Lagu Kita</h2>
+
+        <p>
+            Lagu ini aku pilih khusus buat kita. 🤍
+        </p>
+
+        <img src="images/Stephen Sanchez.png" class="music-cover">
+
+        <h3>Until I Found You</h3>
+
+        <audio id="song" controls>
+            <source src="music/music.mp3" type="audio/mpeg">
+            Browser kamu tidak mendukung audio.
+        </audio>
+
+        <p class="music-text">
+            "Terima kasih sudah menjadi bagian terindah dalam hidupku."
+        </p>
+
+        <button onclick="backMenu()">
+            ⬅ Kembali
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= ENDING ================= -->
+
+<section id="ending" class="page">
+
+    <div class="card ending-card">
+
+        <h1>❤️</h1>
+
+        <h2>Terima Kasih Sayang</h2>
+
+        <p>
+
+            Happy 1 Month Anniversary 🤍
+
+            Terima kasih sudah bertahan sampai hari ini.
+
+            Semoga ini menjadi awal dari perjalanan kita
+            yang panjang.
+
+        </p>
+
+        <p>
+
+            Aku akan selalu berusaha menjadi
+            orang terbaik untuk kamu.
+
+        </p>
+
+        <h2>
+
+            I LOVE YOU
+
+            <br>
+
+            FOREVER ❤️
+
+        </h2>
+
+        <button onclick="backMenu()">
+            ⬅ Kembali
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= SCRIPT ================= -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
